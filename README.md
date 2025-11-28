@@ -22,7 +22,7 @@ OpenAPI 3.0 YAML 스펙 문서를 보기 좋은 PDF 문서로 변환하는 Pytho
 ### 1. 저장소 클론
 
 ```bash
-git clone https://github.com/lfin-open/convert_openapi_to_pdf.git
+git clone https://github.com/lfin-open/convert-openapi-to-pdf.git
 cd convert_openapi_to_pdf
 ```
 
